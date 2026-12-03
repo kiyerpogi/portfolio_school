@@ -58,7 +58,7 @@ export function ProfilePortrait({ active = false }: { active?: boolean }) {
     return (
         <Image
             className={active ? "portrait active" : "portrait"}
-            src="/kierpogi.jpg"
+            src="/kierpogi.png"
             alt="Profile Portrait"
             width={200}
             height={200}
