@@ -36,13 +36,12 @@ export const PROFILE = {
 }
 
 export const SKILLS: Skill[] = [
-  { name: "C++", level: 82 },
-  { name: "C#", level: 74 },
-  { name: "Python", level: 68 },
-  { name: "JavaScript", level: 70 },
-  { name: "HTML5", level: 92 },
-  { name: "CSS3", level: 88 },
-  { name: "Java", level: 80 }
+  { name: "C++", level: 55 },
+  { name: "C#", level: 40 },
+  { name: "JavaScript", level: 50 },
+  { name: "HTML5", level: 85 },
+  { name: "CSS3", level: 70 },
+  { name: "Java", level: 55 }
 ]
 
 export const TOOLS = [
@@ -72,6 +71,12 @@ export const HOBBIES = [
 export const EDUCATION: TimelineEntry[] = [
     {
         date: "2025-Present",
+        title: "Web Development Bootcamp",
+        text: "Online Coursework",
+        badge: "Web Development NCIII - Holder"
+    },
+    {
+        date: "2025-Present",
         title: "Cavite State University - Silang Campus, Cavite",
         text: "Bachelor of Science in Information Technology",
         badge: "1st Year · Dean's Lister"
@@ -82,17 +87,11 @@ export const EDUCATION: TimelineEntry[] = [
         text: "Cavite State University - Silang Campus, Cavite",
         badge: "With Highest Honors"
     },
-    {
-        date: "2025-Present",
-        title: "Web Development Bootcamp",
-        text: "Online Coursework",
-        badge: "Web Development NCIII - Holder"
-    }
 ]
 
 export const EXPERIENCE: TimelineEntry[] = [
     {
-        date: "2 years",
+        date: "1 year",
         title: "Qtek Dynamic Training Inc.",
         text: "Technical Support"
     }
@@ -101,5 +100,5 @@ export const EXPERIENCE: TimelineEntry[] = [
 export const PROJECTS: Project[] = [
     { language: "C++", title: "Basic Calculator", mark: "++" },
     { language: "Java", title: "Quiz Me, Baby", mark: "J" },
-    { language: "C#", title: "Guess the Nummber, Baby", mark: "#" }
+    { language: "C#", title: "Guess the Number, Baby", mark: "#" }
 ]
