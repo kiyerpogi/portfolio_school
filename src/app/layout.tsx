@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Binayug, Kiervin | Portfolio",
   description: "School project portfolio of Kiervin Binayug, an IT student at the Cavite State University.",
+  icons: {
+    icon: "/marvel.ico",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
