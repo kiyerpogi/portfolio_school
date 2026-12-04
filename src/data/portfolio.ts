@@ -84,7 +84,7 @@ export const EDUCATION: TimelineEntry[] = [
     {
         date: "2023-2025",
         title: "Senior High School",
-        text: "Philippine Science High School - Dasmariñas, Cavite",
+        text: "Philippine Christian University - Dasmariñas, Cavite",
         badge: "With Highest Honors"
     },
 ]
